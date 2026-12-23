@@ -433,3 +433,9 @@ Coen vraagt expliciet een moderner blogoverzicht, hogere vullende foto's, drie k
 - Cacheversie van CSS alleen op advieshub vernieuwd. Nieuwe stijlen uitsluitend binnen `.journal-page`, geen herontwerp van productpagina's of homepage. Bestaande metadata, canonicals, tracking en URL's behouden. Geen nieuwe SEO-strategie of exports nodig voor deze gerichte ontwerpwijziging.
 - Builder en validator geslaagd voor 41 pagina's; syntax/diffcontrole geslaagd. Browser bij werkelijk 390, 768 en 1440 CSS-pixels: HTTP 200, respectievelijk 1/2/3 kolommen, geen overflow, ontbrekende beelden of JavaScript-fouten. Filters Nieuws (1), Graszaad (5), Alles (30), doorklik naar Vos, eerste FAQ en mobiel menu gecontroleerd. Screenshot mobiel/desktop visueel beoordeeld. QA buiten webroot onder `/private/tmp/ecoyard-journal-*`.
 - Commit/push naar origin/main expliciet geautoriseerd in deze opdracht. Hosting blijft handmatig door Coen ophalen uit GitHub; geen hostinginstellingen gewijzigd.
+
+## 24. Gazonpost — 23 december 2026
+
+- Homepage na advies uitgebreid met een HTML-formulier voor Brevo-lijst #4 (Nieuwsbrief – Eco Yard Supply). Directe aanmelding zonder dubbele opt-in, verborgen spamveld, Nederlandse feedback en afmeldinformatie. Welkomstsjabloon #7 gekoppeld als enkele bevestigingsmail. Verdere campagnes zijn niet ingepland.
+- Lokale sitevalidator voor 41 pagina's geslaagd. Chrome op 390 en 1440 px bekeken. Leeg veld geblokkeerd. Eén echte test vanaf de lokale homepage gaf een succesmelding, lijstlidmaatschap en verzendstatus Sent in Brevo.
+- Commit en push naar main goedgekeurd. Plesk toont het inlogscherm. Controleer na de serverupdate /#nieuwsbrief en public/assets/js/gazonpost.js.
