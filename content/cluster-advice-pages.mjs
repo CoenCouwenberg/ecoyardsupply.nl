@@ -165,29 +165,28 @@ export const clusterAdvicePages = [
   },
   {
     slug: "graszaad-bewaren",
-    title: "Graszaad bewaren: houdbaarheid en restanten van KingSeed",
-    seoTitle: "Graszaad bewaren en houdbaarheid | Eco Yard Supply",
-    description: "KingSeed graszaad over? Lees de bewaarrichtlijnen, noteer de openingsdatum en bereken hoeveel je voor een volgende zaai- of herstelbeurt nodig hebt.",
+    dateModified: "2026-12-27",
+    title: "Hoe lang kun je graszaad bewaren?",
+    seoTitle: "Hoe lang kun je graszaad bewaren? | Eco Yard Supply",
+    description: "KingSeed Allround blijft ongeopend twee jaar houdbaar en na openen één jaar, mits donker en droog bewaard. Lees wat je met een restant doet.",
     eyebrow: "Houdbaarheid graszaad",
-    intro: "Na doorzaaien blijft geregeld graszaad over. Bewaar het restant samen met de productinformatie, zodat je later nog weet welk mengsel je hebt en wanneer je de verpakking hebt geopend. De termijn op het productblad geldt onder de genoemde bewaarvoorwaarden.",
-    summary: "Het KingSeed Allround-productblad vermeldt twee jaar houdbaarheid ongeopend en één jaar na openen, mits donker en droog bewaard. Controleer de actuele verpakking en de bewaargeschiedenis. Deze termijnen gelden voor dit product en zijn geen algemene garantie voor elk graszaad.",
-    photo: { product: "kingseed", label: "Overzicht", caption: "Bewaar een restant KingSeed met de bijbehorende productinformatie en noteer wanneer je de verpakking opent." },
+    intro: "Voor KingSeed Allround geldt een houdbaarheid van twee jaar ongeopend en één jaar na openen, mits je het graszaad donker en droog bewaart. Heb je ander graszaad in huis? Kijk dan op de verpakking van dat mengsel welke termijn en bewaarvoorwaarden gelden.",
+    summary: "Noteer bij de eerste zaaibeurt de openingsdatum. Bewaar het etiket met de partijcode en sluit de verpakking na gebruik. Bij twijfel over vocht of ouderdom geeft de vermelde termijn alleen geen zekerheid.",
+    photo: { product: "kingseed", label: "Emmer 3,75 kg", caption: "Bewaar een restant KingSeed met de bijbehorende productinformatie en noteer wanneer je de verpakking opent." },
     body: `
-<h2 id="termijn">Welke houdbaarheid moet je aanhouden?</h2>
-<p>Lees zowel de verpakking als het productblad van jouw partij. De vermelding “twee jaar ongeopend” betekent niet dat je zonder meer twee jaar vanaf jouw aankoopdatum mag rekenen. Bewaar een eventueel vermelde datum of partijcode, zodat je bij twijfel gericht navraag kunt doen.</p>
-<p>Op de <a href="/producten/kingseed">KingSeed-productpagina</a> staat het productblad met de bevestigde bewaarrichtlijnen. Een andere verpakking of een ander merk kan eigen voorwaarden hebben.</p>
-<h2 id="bewaren">Maak het restant herkenbaar</h2>
-<ol class="steps-list"><li><strong>Noteer de openingsdatum.</strong> Schrijf die op de verpakking zodra je begint met zaaien.</li><li><strong>Houd productgegevens bij het zaad.</strong> Bewaar mengselnaam, partijgegevens en gebruiksaanwijzing. Meng onbekende restanten niet ongemerkt door elkaar.</li><li><strong>Bewaar donker en droog.</strong> Kies een plek die aan de productvoorwaarden voldoet en voorkom dat regen of vocht bij het restant kan komen.</li><li><strong>Sluit de verpakking na gebruik.</strong> Zet het restant pas terug nadat je schoon en droog hebt gewerkt.</li></ol>
-<h2 id="opnieuw">Kun je het volgend seizoen nog gebruiken?</h2>
-<p>Bekijk eerst de openingsdatum en wat je weet over de opslag. Bij een onbekende leeftijd of twijfel over vocht kun je de opgegeven houdbaarheid niet zomaar als bevestiging gebruiken dat het restant nog goed is. Geef die onzekerheid door wanneer je advies vraagt.</p>
-<p>Past het restant nog binnen de voorwaarden, bereken dan wat je nodig hebt voordat je gaat strooien. Bij KingSeed is dat bijvoorbeeld 400 gram voor 40 m² doorzaai, op basis van 10 g/m². De <a href="/advies/hoeveel-graszaad-per-m2">berekening voor graszaad per m²</a> laat ook het verschil met nieuwe aanleg zien.</p>
-<h2 id="hoeveelheid">Voorkom een onnodig grote voorraad</h2>
-<p>Meet vooraf hoeveel je werkelijk wilt zaaien. Heb je na de berekening nog zaad over, strooi dat niet extra dik om de verpakking leeg te maken. Bewaren volgens het voorschrift of vooraf een passende verpakkingshoeveelheid bespreken is een betere vervolgstap.</p>
-<p>Let bij hergebruik ook op <a href="/advies/wanneer-graszaad-zaaien">een geschikt zaaimoment</a>. Goed bewaard zaad neemt de voorwaarden voor bodemtemperatuur, vocht en nazorg niet weg.</p>`,
-    faq: [
-      ["Hoe lang is KingSeed na openen houdbaar?", "Het productblad noemt één jaar na openen, mits donker en droog bewaard. Controleer ook de actuele verpakking en eventuele partijinformatie."],
-      ["Kan ik de hele rest van de emmer over mijn gazon strooien?", "Meet en bereken eerst de benodigde hoeveelheid. Een restant is geen reden om meer te zaaien dan de productspecifieke richtlijn."],
-    ],
+<h2 id="termijn">Vanaf welke datum tel je?</h2>
+<p>Op de kassabon staat wanneer je het graszaad hebt gekocht. Daarmee weet je nog niet wanneer de houdbaarheid van een ongeopende verpakking ingaat. Controleer de datum en de partijcode op de verpakking. Is de betekenis van de datum onduidelijk? Houd de code bij de hand als je navraag doet.</p>
+<p>Schrijf bij de eerste zaaibeurt de openingsdatum op het deksel of op de zak. Laat het etiket zitten. Zo kun je straks ook de dosering voor jouw mengsel terugvinden.</p>
+<h2 id="opnieuw">Kan ik graszaad van vorig jaar nog gebruiken?</h2><div class="table-wrap"><table class="advice-table compact-table"><thead><tr><th scope="col">Wat weet je nog?</th><th scope="col">Wat doe je met het restant?</th></tr></thead>
+<tbody><tr><td>De verpakking is dicht gebleven.</td><td>Controleer de vermelde datum én of het zaad steeds droog en donker heeft gestaan.</td></tr>
+<tr><td>Je weet wanneer de verpakking openging.</td><td>Vergelijk de openingsdatum met de termijn na openen. Controleer ook de overige aanwijzingen op het etiket.</td></tr>
+<tr><td>De zak is vochtig geworden of de datum ontbreekt.</td><td>De bewaartermijn alleen geeft dan te weinig houvast. Vraag advies met de mengselnaam, partijcode en wat je nog weet over de opslag.</td></tr></tbody></table></div>
+<h2 id="bewaren">Hoe bewaar je een aangebroken verpakking?</h2>
+<p>Zet de verpakking tijdens het zaaien op een droge plek. Gebruik een schone, droge schep en sluit het restant direct weer af. Houd verschillende mengsels apart. Anders weet je volgend seizoen niet meer welke hoeveelheid je per vierkante meter nodig hebt.</p>
+<h2 id="hoeveelheid">Hoeveel heb je nog nodig om door te zaaien?</h2><aside class="note-card">Voor 40 m² doorzaai heb je bij KingSeed Allround 400 gram nodig. Weeg dat eerst af. Blijft er zaad over, sluit de verpakking dan weer af in plaats van de laatste hand over het gazon te verdelen.</aside>
+<p>Bij nieuwe aanleg gebruik je een andere hoeveelheid. Bekijk <a href="/advies/hoeveel-graszaad-per-m2">hoeveel graszaad je per m² nodig hebt</a> en controleer <a href="/advies/wanneer-graszaad-zaaien">wanneer je kunt zaaien</a>.</p>
+    `,
+    faq: [["Begint na openen een nieuwe termijn boven op de twee jaar?", "Tel de termijnen niet bij elkaar op. Kijk naar de openingsdatum én naar de datum en voorwaarden op je verpakking."], ["Komt mijn gras niet op doordat het zaad te oud is?", "Dat kun je aan een kale plek alleen niet zien. Controleer ook het vocht, de bodemtemperatuur en het contact van het zaad met de grond. Lees <a href=\"/advies/graszaad-komt-niet-op\">wat je controleert als graszaad niet opkomt</a>."]],
     related: ["hoeveel-graszaad-per-m2", "graszaad-komt-niet-op", "gazon-doorzaaien"],
     sourceNote: seedSource + '<p>De bewaartermijnen zijn niet uitgebreid tot andere merken of omstandigheden. De werklijst helpt om de genoemde droge en donkere opslag en de openingsdatum in de praktijk bij te houden.</p>',
     product: seed,
@@ -320,4 +319,4 @@ export const clusterAdvicePages = [
     sourceNote: '<p>Voor het onderscheid tussen concrete producttoepassingen: <a href="https://www.pokon.nl/producten/item/aanplantgrond-tuinplanten-bomen-hagen-bio-30l/">Pokon aanplantgrond voor volle grond</a> en <a href="https://www.pokon.nl/producten/item/potgrond-universeel-10l/">Pokon Potgrond</a>, geraadpleegd 25 oktober 2026. Hun samenstelling, mengverhoudingen en voedingsduur zijn geen voorschrift voor Vitalmix. Vitalmix-gegevens komen van Eco Yard Supply, 28 september 2026.</p>',
     product: { href: "/producten/vitalmix", label: "Bekijk Vitalmix aanplantgrond", note: "Aanplantgrond in zakken van 50 liter. Bespreek plantsoort, bestaande bodem, verwerking en benodigde hoeveelheid voor jouw project." },
   },
-].map(page => ({ ...page, datePublished: date, dateModified: date }));
+].map(page => ({ datePublished: date, dateModified: date, ...page }));

@@ -1,7 +1,7 @@
 import fs from "node:fs/promises";
 import { tagManagerHead, tagManagerBody } from "./tag-manager.mjs";
 import path from "node:path";
-import { priceUpdate } from "../content/product-prices.mjs";
+import { priceUpdate, productPrices } from "../content/product-prices.mjs";
 import { adviceHub, advicePages } from "../content/advice-pages.mjs";
 
 import { productPhotos, photoUpdate, photoImage, imageSchema, gallery, orderPanel, cardPrice, orderLink, orderTracking, articlePhoto, detailPhoto, refreshHandwrittenPages } from "./product-photos.mjs";
@@ -133,9 +133,9 @@ function hubPage() {
     { title: "Nieuws en verkooppunten", slugs: ["dungking-handelsonderneming-vos-wanroij"] },
     { title: "Graszaad", slugs: ["wanneer-graszaad-zaaien", "hoeveel-graszaad-per-m2", "gazon-doorzaaien", "graszaad-komt-niet-op", "graszaad-bewaren"] },
     { title: "Aanplantgrond", slugs: ["aanplantgrond-of-tuinaarde", "hoeveel-aanplantgrond-nodig", "aanplantgrond-of-potgrond"] },
-    { title: "Gazon verzorgen", slugs: ["gazon-bemesten", "gazon-herstellen", "organische-gazonmest-of-kunstmest", "gazon-bemesten-voorjaar", "gazon-bemesten-najaar", "mest-voor-graszoden", "hoeveel-gazonmest-per-m2", "gazon-bemesten-bij-droogte"] },
+    { title: "Gazon verzorgen", slugs: ["gazon-bemesten", "gazon-bemesten-schema", "gazon-herstellen", "organische-gazonmest-of-kunstmest", "gazon-bemesten-voorjaar", "gazon-bemesten-najaar", "mest-voor-graszoden", "hoeveel-gazonmest-per-m2", "gazon-bemesten-bij-droogte"] },
     { title: "Bodeminsecten", slugs: ["engerlingen-in-gazon", "emelten-in-gazon", "verschil-engerlingen-en-emelten"] },
-    { title: "Tuin, borders en bomen", slugs: ["tuin-bemesten", "rozen-bemesten", "borders-bemesten", "beukenhaag-bemesten", "fruitbomen-bemesten"] },
+    { title: "Tuin, borders en bomen", slugs: ["tuin-bemesten", "onderhoudsschema-tuin", "rozen-bemesten", "borders-bemesten", "beukenhaag-bemesten", "fruitbomen-bemesten"] },
   ];
   const groupedSlugs = new Set(adviceGroups.flatMap(group => group.slugs));
   adviceGroups.push({ title: "Bodem en bemesting", slugs: advicePages.filter(page => !groupedSlugs.has(page.slug)).map(page => page.slug) });
@@ -187,10 +187,11 @@ function vitalmixPage() {
 
 function novafermPage() {
   const canonical = `${site}/producten/novaferm-viva`;
-  const title = "NovaFerm Viva plantenhulpmiddel · 1 liter | Eco Yard Supply";
-  const description = "NovaFerm Viva is een biologisch plantenhulpmiddel voor de bodem. Bekijk de toepassing, dosering en gebruiksaanwijzing. Fles van 1 liter voor 500 m².";
+  const title = "NovaFerm Viva kopen | 1 liter voor 500 m²";
+  const price = (productPrices["novaferm-viva"][0].cents / 100).toFixed(2).replace(".", ",");
+  const description = `NovaFerm Viva bestel je bij Eco Yard Supply via WhatsApp. Een fles van 1 liter kost € ${price} inclusief btw. Bespreek afhalen of levering direct met ons.`;
   const schema = { "@context": "https://schema.org", "@graph": [
-    { "@type": "WebPage", "@id": `${canonical}#page`, name: title, description, url: canonical, dateModified: priceUpdate, inLanguage: "nl-NL" },
+    { "@type": "WebPage", "@id": `${canonical}#page`, name: title, description, url: canonical, dateModified: [priceUpdate, "2026-12-27"].sort().at(-1), inLanguage: "nl-NL" },
     { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: `${site}/` }, { "@type": "ListItem", position: 2, name: "Producten", item: `${site}/producten/` }, { "@type": "ListItem", position: 3, name: "NovaFerm Viva", item: canonical }] }
   ] };
   return makePortable(`${head({ title, description, canonical, type: "website", schema })}<body class="article-page">${tagManagerBody}${header()}<main id="inhoud">
@@ -297,7 +298,7 @@ const homeHtml = await fs.readFile(homeFile, "utf8");
 await fs.writeFile(homeFile, homeHtml.replace(/<!-- novaferm-section:start -->[\s\S]*?<!-- novaferm-section:end -->/, `<!-- novaferm-section:start -->${makePortable(novafermSection(), "", "./")}<!-- novaferm-section:end -->`));
 
 const urls = [
-  ["/", "2026-11-10"], ["/producten/", priceUpdate], ["/producten/novaferm-viva", priceUpdate], ["/producten/kingseed", priceUpdate], ["/producten/vitalmix", priceUpdate], ["/producten/startersmest", priceUpdate], ["/producten/gazonmest", priceUpdate], ["/producten/bordermest", priceUpdate], ["/producten/aanplantmest", priceUpdate],
+  ["/", "2026-11-10"], ["/producten/", priceUpdate], ["/producten/novaferm-viva", [priceUpdate, "2026-12-27"].sort().at(-1)], ["/producten/kingseed", priceUpdate], ["/producten/vitalmix", priceUpdate], ["/producten/startersmest", priceUpdate], ["/producten/gazonmest", priceUpdate], ["/producten/bordermest", priceUpdate], ["/producten/aanplantmest", priceUpdate],
   ["/voor-hoveniers", seedUpdate], ["/advies/", advicePages.map(articleModified).sort().at(-1)], ...advicePages.map((page) => [`/advies/${page.slug}`, articleModified(page)]),
 ];
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([url, lastmod]) => `  <url><loc>${site}${url}</loc><lastmod>${lastmod}</lastmod></url>`).join("\n")}\n</urlset>\n`;

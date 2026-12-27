@@ -3,6 +3,102 @@ import { clusterAdvicePages } from "./cluster-advice-pages.mjs";
 
 export const advicePages = [
   ...newsPages,
+  {
+    slug: "gazon-bemesten-schema",
+    title: "Gazon bemesten met een jaarschema",
+    seoTitle: "Gazon bemesten | Schema per maand en dosering",
+    description: "Plan je gazonbemesting per seizoen. Bekijk de Dungking-dosering voor 30, 60 en 100 m² en houd bij wanneer en hoeveel je hebt gestrooid.",
+    datePublished: "2026-12-27",
+    eyebrow: "Jaarkalender",
+    intro: "Plan een eerste controle in het voorjaar, een tweede in juni of juli en een laatste in het najaar. Strooi alleen als het gras groeit, de bodem voldoende vochtig is en de gekozen mest bij dat moment past.",
+    summary: "Voor 60 m² reken je met 4 kg Dungking Gazonmest per onderhoudsbeurt of 6 kg Border- en Najaarsmest bij een najaarsbeurt. Noteer de werkelijke gift onderaan het schema.",
+    photo: {"product": "startersmest", "label": "Overzicht", "caption": "Dungking Startersmest voor de vroege voorjaarsstart."},
+    body: `
+<h2>Welke gazonmest gebruik je in welke maand?</h2>
+<p>Lees elke rij als een moment om je gazon te beoordelen. De twee voorjaarsperioden overlappen. Kies de toepassing die bij je grasmat past en noteer meteen wat je doet.</p><div class="table-wrap"><table class="advice-table"><thead><tr><th scope="col">Periode</th><th scope="col">Wat controleer je?</th><th scope="col">Product en dosering per beurt</th></tr></thead>
+<tbody><tr><td>Januari</td><td>Bekijk wat je vorig najaar hebt gebruikt.</td><td>Geen gift opgenomen in dit schema.</td></tr>
+<tr><td>Februari – mei</td><td>Is een vroege start nodig en is de grond geschikt?</td><td>Dungking Startersmest · 1 kg per 15 m²</td></tr>
+<tr><td>Maart – april</td><td>Groeit het gras en is onderhoud nodig? Controleer eerst de vorige gift.</td><td>Dungking Gazonmest · 1 kg per 15 m²</td></tr>
+<tr><td>Juni – juli</td><td>Is aanvullende voeding nodig? Bij droogtestress wacht je.</td><td>Dungking Gazonmest · 1 kg per 15 m²</td></tr>
+<tr><td>Augustus</td><td>Hoe herstelt de grasmat na de zomer?</td><td>Geen vaste gift met Dungking Gazonmest.</td></tr>
+<tr><td>September – november</td><td>Is de grond vochtig en vrij van afgevallen blad?</td><td>Dungking Border- en Najaarsmest · 1 kg per 10 m² gazon</td></tr>
+<tr><td>December</td><td>Controleer of je de laatste beurt hebt genoteerd.</td><td>Geen gazongift opgenomen.</td></tr></tbody></table></div>
+<p>Bekijk ook het productblad van <a href="/producten/gazonmest">Dungking Gazonmest</a>. Bekijk bij twijfel <a href="/advies/gazon-bemesten">wanneer je gras kunt bemesten</a> of controleer <a href="/advies/gazon-bemesten-bij-droogte">wat je doet bij aanhoudende droogte</a>.</p>
+<h2>Hoeveel weeg je af voor jouw gazon?</h2><div class="table-wrap"><table class="advice-table"><thead><tr><th scope="col">Gazon</th><th scope="col">Gazonmest per onderhoudsbeurt</th><th scope="col">Border- en Najaarsmest per najaarsbeurt</th></tr></thead>
+<tbody><tr><td>30 m²</td><td>2 kg</td><td>3 kg</td></tr>
+<tr><td>60 m²</td><td>4 kg</td><td>6 kg</td></tr>
+<tr><td>100 m²</td><td>Circa 6,67 kg</td><td>10 kg</td></tr></tbody></table></div><aside class="note-card"><b>Gazon van 60 m²</b> · Kies je in juni voor Gazonmest, dan weeg je 4 kg af. De 6 kg in de laatste kolom hoort bij een andere meststof en een andere periode. Zet alleen de uitgevoerde beurt in je overzicht.</aside>
+<p>Heeft je grasmat een andere maat? Gebruik de <a href="/advies/hoeveel-gazonmest-per-m2">rekentabel voor gazonmest per m²</a>. Controleer altijd de actuele verpakking.</p>
+<h2>Wat heb je dit jaar al gestrooid?</h2>
+<p>Print dit overzicht of neem het over in je telefoon. Stel je een beurt uit, schrijf dan de reden op en laat de hoeveelheid leeg. Zo zie je later of je alleen hebt gekeken of ook hebt gestrooid.</p><div class="table-wrap"><table class="advice-table"><thead><tr><th scope="col">Controle</th><th scope="col">Datum</th><th scope="col">Product en hoeveelheid</th><th scope="col">Groei en bodem</th></tr></thead>
+<tbody><tr><td>Voorjaar</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td>Zomer</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+<tr><td>Najaar</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr></tbody></table></div>
+    `,
+    faq: [["Wat doe ik als mijn gazon uit losse stukken bestaat?", "Meet elk deel apart. Weeg de hoeveelheid per deel af, zodat je bij het laatste stuk niet hoeft te schatten hoeveel er nog in de emmer zit."], ["Moet ik twee beurten noteren als ik kruislings strooi?", "Nee. Je verdeelt dezelfde afgewogen hoeveelheid over twee richtingen. Noteer één beurt met de totale hoeveelheid."], ["Geldt dit schema ook voor net gelegde graszoden?", "Dit overzicht gaat over onderhoud van bestaand gras. Kijk bij nieuwe zoden eerst naar de bodemvoorbereiding en de voeding die bij de aanleg al is gegeven."], ["Kan ik het schema gebruiken voor een ander merk?", "Neem de controlemomenten als geheugensteun. Vul de perioden en hoeveelheden in aan de hand van de verpakking van je eigen product."]],
+    related: ["gazon-bemesten", "gazon-bemesten-voorjaar", "gazon-bemesten-najaar"],
+    sourceNote: "<p>De perioden en hoeveelheden komen uit de productbladen van <a href=\"/public/assets/pdfs/dungking-startersmest.pdf\">Startersmest</a> en <a href=\"/public/assets/pdfs/dungking-gazonmest.pdf\">Gazonmest</a>.</p>",
+    product: {"href": "/producten/startersmest", "label": "Bekijk Dungking Startersmest", "note": "Dungking Startersmest voor de vroege voorjaarsstart."},
+  },
+  {
+    slug: "onderhoudsschema-tuin",
+    title: "Onderhoudsschema voor gazon, hagen en borders",
+    seoTitle: "Onderhoudsschema voor gazon, hagen en borders",
+    description: "Plan het onderhoud van je tuin. Bekijk per seizoen wat je controleert bij gras, hagen en borders en hoe je de juiste hoeveelheid mest bepaalt.",
+    datePublished: "2026-12-27",
+    eyebrow: "Tuinonderhoud",
+    intro: "Plan voor je tuin een onderhoudsronde in het voorjaar, in de zomer en in het najaar. Loop bij elke ronde eerst over het gazon, controleer daarna de grond onder de haag en kijk tot slot welke planten in de border goed groeien en welke achterblijven.",
+    summary: "Meet een gazon en een border in vierkante meters. Noteer voor een nieuwe haag ook de lengte in strekkende meters. Zo houd je de doseringen uit elkaar.",
+    photo: {"product": "bordermest", "label": "Overzicht", "caption": "Dungking Border- en Najaarsmest heeft voor borders en gazons verschillende toepassingsperioden."},
+    body: `
+<h2>Wat controleer je bij elke onderhoudsronde?</h2><div class="table-wrap"><table class="advice-table"><thead><tr><th scope="col">Wanneer?</th><th scope="col">Gazon</th><th scope="col">Haag</th><th scope="col">Border</th></tr></thead>
+<tbody><tr><td>Voorjaar</td><td>Kijk of het gras alweer groeit en waar water blijft staan.</td><td>Controleer de plantstrook. Maak onderscheid tussen een pas geplante en een gevestigde haag.</td><td>Markeer nieuwe aanplant en meet de bestaande border apart.</td></tr>
+<tr><td>Juni en juli</td><td>Vergelijk de groei op zonnige en beschaduwde plekken. Kijk terug naar de voorjaarsgift.</td><td>Voel onder het blad of regen de grond heeft bereikt.</td><td>Controleer de bodem tussen de planten voordat je bijmest.</td></tr>
+<tr><td>Augustus</td><td>Bekijk welke plekken na droogte herstellen.</td><td>Controleer de grond langs de hele haag, ook bij de uiteinden.</td><td>Noteer welke planten slap blijven staan en controleer daar het vocht.</td></tr>
+<tr><td>Najaar</td><td>Haal blad van de grasmat en beoordeel de bodem.</td><td>Controleer bij nieuwe planten het vocht rond de kluit.</td><td>Kijk per plantgroep of een najaarsgift past.</td></tr></tbody></table></div>
+<h2>Waarom de grond onder de haag apart controleren?</h2>
+<p>Een nat gazon vertelt je weinig over de grond direct onder de haag. Schuif het blad opzij en voel op verschillende plekken in de plantstrook. Is de grond daar droog terwijl het gras ernaast vochtig is? Beoordeel eerst de watervoorziening voordat je extra voeding geeft.</p>
+<p>Bij een <a href="/advies/beukenhaag-bemesten">beukenhaag</a> maakt ook de leeftijd verschil. De richtlijn voor het planten van een haag kun je niet ieder voorjaar opnieuw gebruiken voor een bestaande haag.</p>
+<h2>Hoe reken je voor gras, haag en border?</h2><aside class="note-card">Neem als rekenvoorbeeld 10 strekkende meter nieuwe haag en 30 m² bestaand gazon. Bij aanplant vermeldt Dungking Aanplantmest 5 kg voor die 10 meter. Voor een passende onderhoudsbeurt met Dungking Gazonmest kom je bij 30 m² op 2 kg. Houd de hoeveelheden apart, ook als je beide klussen op dezelfde dag doet.</aside>
+<p>Meet voor een bestaande border alleen het te behandelen oppervlak. Het productblad van <a href="/producten/bordermest">Dungking Border- en Najaarsmest</a> noemt voor borders 1 kg per 15 m² in maart en april of juni en juli. Voor september tot en met december is dat 1 kg per 10 m². Controleer per keer of voeding nodig is. Lees ook <a href="/advies/borders-bemesten">hoe je een bestaande of nieuwe border bemest</a>.</p>
+<h2>Hoe maak je van dit schema je eigen tuinplan?</h2>
+<p>Teken de tuin met de grasmat, de haag en de borders. Schrijf bij elk deel de maat, de datum van de vorige gift en wat je opvalt. Markeer plekken waar na een bui water blijft staan. Zo kun je bij een volgende ronde precies daar beginnen. Bekijk voor de productkeuze het overzicht <a href="/advies/tuin-bemesten">tuin bemesten</a>.</p>
+    `,
+    faq: [["Kan ik in december nog dezelfde mest op het gazon strooien als in de border?", "Voor de border loopt de genoemde periode tot en met december. Voor het gazon eindigt de aangegeven najaarsperiode in november."], ["Hoe plan ik de snoei van een gemengde haag?", "Noteer eerst welke soorten erin staan. Met alleen de lengte van de haag en de bemestingskalender kun je geen betrouwbare snoeidatum kiezen."], ["Wat geef ik door als ik advies wil over een slecht groeiende plek?", "Stuur een overzichtsfoto en een detail van de plek. Vermeld om welke planten het gaat, hoe vochtig de bodem is en wat je de laatste keer hebt gebruikt."]],
+    related: ["tuin-bemesten", "beukenhaag-bemesten", "borders-bemesten"],
+    sourceNote: "<p>Voor het rekenvoorbeeld zijn de richtlijnen voor <a href=\"/producten/aanplantmest\">Aanplantmest</a> en <a href=\"/producten/gazonmest\">Gazonmest</a> gebruikt.</p>",
+    product: {"href": "/producten/bordermest", "label": "Bekijk Dungking Border- en Najaarsmest", "note": "Dungking Border- en Najaarsmest heeft voor borders en gazons verschillende toepassingsperioden."},
+  },
+  {
+    slug: "biologische-mest",
+    title: "Biologische mest kiezen: wat vertelt het etiket?",
+    seoTitle: "Biologische mest kiezen | Wat staat er op het etiket?",
+    description: "Zoek je biologische mest? Lees welke informatie je op de verpakking controleert en wat insectenmest, NPK en de productnaam je vertellen.",
+    datePublished: "2026-12-27",
+    eyebrow: "Meststoffen vergelijken",
+    intro: "Zoek je biologische mest, controleer dan welke biologische toepassing de fabrikant voor het exacte product kan onderbouwen. Alleen de vermelding ‘organisch’ of ‘met insectenmest’ op de zak geeft daarover geen uitsluitsel.",
+    summary: "Vraag naar het actuele productblad van de exacte variant. Een grondstofpercentage vertelt iets anders dan een NPK-waarde. Geen van beide bewijst een biologische certificering.",
+    photo: {"product": "aanplantmest", "label": "Emmer", "caption": "Controleer de volledige naam van de meststof voordat je het productblad erbij pakt."},
+    body: `
+<h2>Wat bedoel je met biologische mest?</h2>
+<p>Wil je weten waar de grondstoffen vandaan komen? Kijk dan bij de samenstelling. Wil je dat een meststof aan een specifieke biologische eis voldoet? Schrijf die eis op en vraag de leverancier waar je de bevestiging voor precies deze meststof kunt vinden.</p>
+<p>Dat onderscheid helpt ook als je voor iemand anders inkoopt. Een klant die vraagt om mest met organische grondstoffen kan een andere keuze maken dan een opdrachtgever die bewijs voor een bepaalde toepassing verlangt. Lees meer over de <a href="/advies/organische-mest">betekenis van organische mest</a>.</p>
+<h2>Waar kijk je op de verpakking?</h2><div class="table-wrap"><table class="advice-table compact-table"><thead><tr><th scope="col">Gegeven</th><th scope="col">Wat kun je ermee?</th></tr></thead>
+<tbody><tr><td>Productnaam en variant</td><td>Vergelijk de naam op de zak met die op het productblad. Binnen één merk kunnen de samenstellingen verschillen.</td></tr>
+<tr><td>Grondstoffen</td><td>Kijk welke bestanddelen de fabrikant noemt en of een percentage op één bestanddeel slaat.</td></tr>
+<tr><td>NPK</td><td>Vergelijk stikstof, fosfor en kalium. De cijfers zeggen op zichzelf niets over biologische certificering.</td></tr>
+<tr><td>Onderbouwing</td><td>Controleer voor welk product en welke toepassing de verklaring geldt. Vraag bij twijfel om de actuele versie.</td></tr></tbody></table></div>
+<h2>Is mest met insectenmest automatisch biologisch?</h2>
+<p>Nee. Neem <a href="/producten/aanplantmest">Dungking Aanplantmest</a>. Het productblad vermeldt ten minste 80% insectenmest. Daarmee weet je iets over de samenstelling van deze bodemverbeteraar. Je kunt uit dat percentage niet afleiden dat de aanplantmest biologisch gecertificeerd is.</p>
+<p>Kijk je vervolgens naar <a href="/producten/gazonmest">Dungking Gazonmest</a>, dan kom je de aanduiding NPK 9-3-6 + 4MgO tegen. Dat is informatie over de voedingsstoffen in de gazonmest. Het percentage insectenmest van de aanplantmest kun je niet overnemen voor dit product.</p>
+<h2>Welke vraag stel je vóór aankoop?</h2><aside class="note-card">‘Ik wil deze meststof gebruiken voor mijn gazon. Op de verpakking staat dat er insectenmest in zit. Kun je me op het actuele productblad aanwijzen welke biologische toepassing voor deze exacte variant is bevestigd?’</aside>
+<p>Stuur een foto van de voorkant én van de samenstelling op de achterkant mee. Als je weet dat het product past bij je doel, bereken je de gift aan de hand van de verpakking. Voor gras kun je de <a href="/advies/hoeveel-gazonmest-per-m2">hoeveelheid gazonmest per m²</a> narekenen.</p>
+    `,
+    faq: [["Geldt de informatie op een zak ook voor een emmer van hetzelfde merk?", "Vergelijk de volledige productnaam, samenstelling en gebruiksaanwijzing. Alleen de merknaam is onvoldoende om vast te stellen dat het om dezelfde meststof gaat."], ["Kan ik aan de kleur van de korrels zien of mest biologisch is?", "Nee. Een detailfoto laat de vorm en kleur zien. Voor de herkomst en onderbouwing heb je de productinformatie nodig."], ["Welke gegevens bewaar ik als de zak leeg is?", "Bewaar het originele etiket met de productnaam, partijgegevens en dosering. Houd het bijbehorende productblad erbij, zodat je de informatie later kunt terugvinden."]],
+    related: ["organische-mest", "insectenmest", "organische-gazonmest-of-kunstmest"],
+    sourceNote: "<p>Vergelijk de productbladen van <a href=\"/public/assets/pdfs/dungking-aanplantmest.pdf\">Aanplantmest</a> en <a href=\"/public/assets/pdfs/dungking-gazonmest.pdf\">Gazonmest</a> voor de samenstelling van beide producten.</p>",
+    product: {"href": "/producten/aanplantmest", "label": "Bekijk Dungking Aanplantmest", "note": "Controleer de volledige naam van de meststof voordat je het productblad erbij pakt."},
+  },
   ...clusterAdvicePages,
   {
     slug: "wanneer-graszaad-zaaien",
@@ -12,6 +108,7 @@ export const advicePages = [
     eyebrow: "Graszaad en zaaimoment",
     intro: "Het juiste zaaimoment hangt niet alleen van de maand af. Voor KingSeed Allround noemt het productblad april tot en met oktober én een minimale bodemtemperatuur van 10 °C. Kijk daarnaast of je de grond in de eerste weken vochtig kunt houden.",
     summary: "Zaai KingSeed Allround van april tot en met oktober bij een bodemtemperatuur van minimaal 10 °C, op goed losgemaakte grond. Houd de grond de eerste weken vochtig. Voor een nieuw gazon geldt 25 g/m²; voor doorzaaien 10 g/m².",
+    dateModified: "2026-12-27",
     body: `
 <h2 id="periode">Van april tot en met oktober: controleer ook de bodem</h2>
 <p>De periode op het productblad is een startpunt. Een warme middag zegt nog niet dat de grond voldoende is opgewarmd. Controleer de bodemtemperatuur op de plek waar je wilt zaaien. Bij minder dan 10 °C voldoet de plantplaats niet aan de voor KingSeed genoemde gebruiksvoorwaarde.</p>
@@ -28,7 +125,8 @@ export const advicePages = [
 <p>Zie je na het zaaien weinig ontwikkeling? Controleer <a href="/advies/graszaad-komt-niet-op">waarom graszaad niet opkomt</a> voordat je meer zaad of voeding toevoegt.</p>
 <h2 id="product">KingSeed Allround voor jouw gazon</h2>
 <p>Bekijk <a href="/producten/kingseed">KingSeed Allround graszaad</a> voor de samenstelling, het bereik per verpakking en het downloadbare productblad. Eco Yard Supply denkt mee met hoveniers en tuinliefhebbers in Noord-Brabant. Vermeld bij je vraag het oppervlak, de hoeveelheid zon en of je een nieuw gazon maakt of doorzaait.</p>
-`,
+<p>Zaai je met een restant van vorig jaar? Lees <a href="/advies/graszaad-bewaren">hoe lang je graszaad kunt bewaren</a>.</p>
+    `,
     faq: [["Wanneer mag je KingSeed Allround zaaien?", "Het productblad noemt april tot en met oktober, op goed losgemaakte grond bij minimaal 10 °C bodemtemperatuur. Houd de grond de eerste weken vochtig."], ["Hoe snel komt KingSeed graszaad op?", "Het productblad noemt zichtbaar resultaat binnen één tot twee weken. De werkelijke opkomst hangt af van temperatuur, vocht en de voorbereiding van het zaaibed."], ["Wanneer maai je het nieuwe gras voor het eerst?", "Het KingSeed-productblad noemt een grashoogte van 8 cm. Controleer dat het jonge gras voldoende vaststaat en maai voorzichtig."]],
     related: ["hoeveel-graszaad-per-m2", "gazon-herstellen", "gazon-bemesten"],
     sourceNote: "<p>Zaaihoeveelheden, samenstelling, toepassingsperiode en gebruiksvoorwaarden komen uit het <a href=\"/public/assets/pdfs/kingseed-allround.pdf\">aangeleverde KingSeed Allround-productblad (PDF)</a>. De actuele verpakking blijft leidend. Rekenvoorbeelden zijn berekend met de daarin vermelde doseringen.</p><p>Algemene voorbereiding en nazorg: <a href=\"https://www.rhs.org.uk/lawns/lawns-from-seed\">RHS: een gazon zaaien</a>. De productspecifieke KingSeed-richtlijnen hierboven komen uit het aangeleverde productblad.</p>",
@@ -177,29 +275,28 @@ export const advicePages = [
   {
     slug: "gazon-bemesten",
     title: "Gazon bemesten: wanneer, hoe vaak en welke mest?",
-    seoTitle: "Gazon bemesten: wanneer, hoe vaak en welke mest? | Eco Yard Supply",
-    description: "Praktische gids voor gazon bemesten in het voorjaar, de zomer en het najaar. Met stappenplan, dosering en productkeuze voor tuinen in Noord-Brabant.",
-    dateModified: "2026-10-25",
+    seoTitle: "Gazon bemesten van maart tot het najaar | Eco Yard Supply",
+    description: "Wanneer kun je gras bemesten? Lees wat je in maart, april, juni, juli en augustus controleert en wanneer je beter wacht met strooien.",
+    dateModified: "2026-12-27",
     eyebrow: "Gazonadvies",
     photo: { product: "gazonmest", label: "Korrels", caption: "Zo zien de korrels van Dungking Gazonmest eruit. Kies de toepassing en weeg de voorgeschreven hoeveelheid af." },
-    intro: "Een gazon bemest je op het moment dat het gras actief groeit en de bodem voldoende vochtig is. Voor de meeste gazons zijn twee groeibeurten en een aangepaste najaarsbemesting een bruikbaar uitgangspunt; stem het aantal beurten altijd af op bodem, weer en conditie van de grasmat.",
-    summary: "Start in het voorjaar zodra het gras groeit, geef zo nodig een tweede gift in juni of juli en kies in het najaar een meststof met een samenstelling die past bij afharding en winterweerbaarheid. Strooi gelijkmatig, houd de productdosering aan en beregen wanneer het daarna lang droog blijft.",
+    intro: "Bemest je gazon wanneer het gras actief groeit en de bodem voldoende vochtig is. Begin in het voorjaar, beoordeel in juni of juli of er opnieuw voeding nodig is en kies in het najaar zo nodig een passende najaarsmest.",
+    summary: "Maart en april vormen samen één onderhoudsperiode voor Dungking Gazonmest. Hetzelfde geldt voor juni en juli. Kijk dus eerst wanneer je voor het laatst hebt gestrooid.",
     body: `
-      <h2 id="wanneer">Wanneer moet je gras of een gazon bemesten?</h2>
-      <p>De kalender is een hulpmiddel, geen harde regel. Gras neemt voeding vooral op wanneer het groeit. Wacht daarom na de winter tot de groei op gang komt en de bodem niet bevroren of kletsnat is. In een droog voorjaar of tijdens een hittegolf stel je bemesting liever uit. Lees hoe je <a href="/advies/gazon-bemesten-bij-droogte">het strooimoment bij droogte of regen beoordeelt</a>.</p>
-      <div class="table-wrap"><table class="advice-table">
-        <thead><tr><th>Periode</th><th>Doel</th><th>Passende keuze binnen het assortiment</th></tr></thead>
-        <tbody>
-          <tr><td>Februari - mei</td><td>Een krachtige start wanneer het bodemleven nog rustig is</td><td>Dungking Startersmest</td></tr>
-          <tr><td>Maart - april</td><td>Groei, kleur, beworteling en een dichtere grasmat ondersteunen</td><td><a href="/producten/gazonmest">Dungking Gazonmest</a></td></tr>
-          <tr><td>Juni - juli</td><td>Voeding aanvullen tijdens het groeiseizoen</td><td>Dungking Gazonmest, als bodem en weer dit toelaten</td></tr>
-          <tr><td>September - november</td><td>Afharding en winterweerbaarheid ondersteunen</td><td><a href="/producten/bordermest">Dungking Border- en Najaarsmest</a></td></tr>
-        </tbody>
-      </table></div>
-      <h2 id="hoe-vaak">Hoe vaak moet je een gazon bemesten?</h2>
-      <p>Twee tot drie gerichte momenten per jaar zijn vaak overzichtelijker dan veel kleine, ongeplande giften. Een intensief gebruikt gazon op lichte grond kan sneller voeding verliezen dan een rustig gazon op voedzame leemgrond. Kijk daarom ook naar groei, kleur, bodemstructuur en het onderhoudsniveau.</p>
-      <p>Meer mest is niet automatisch beter. Te veel voeding kan het gras uit balans brengen en vergroot de kans op uitspoeling of verbranding. Houd de dosering op het actuele etiket of productblad aan.</p>
-      <h2 id="stappenplan">Gazon bemesten in 6 stappen</h2>
+<h2 id="wanneer">Kan ik mijn gras al bemesten in maart of april?</h2>
+<p>Moet je het gras na de winter weer maaien omdat het groeit? Controleer dan ook de grond onder de grasmat. Is die nog bevroren, kletsnat of juist uitgedroogd, wacht dan met strooien.</p>
+<p>Voor een vroege start noemt het productblad van Dungking Startersmest februari tot en met mei. Voor onderhoud met Dungking Gazonmest is de eerste periode maart en april. Heb je al Startersmest gegeven? Kijk dan eerst terug naar die gift voordat je in april weer een zak opent. Lees <a href="/advies/gazon-bemesten-voorjaar">hoe je de voorjaarsmest kiest</a>.</p>
+<h2>Gras bemesten in juni of juli: welke maand kies je?</h2>
+<p>Juni en juli vormen samen één onderhoudsperiode voor Dungking Gazonmest. Kijk wanneer je voor het laatst hebt gestrooid, hoeveel je toen hebt gebruikt en hoe het gras nu groeit. Heb je in juni al bemest, dan is de start van juli op zichzelf geen reden voor een volgende ronde.</p>
+<p>Blijft het gras kort doordat de grond is uitgedroogd? Kijk na een bui of het vocht ook onder de grasmat is gekomen. Wacht tot de groei herstelt. Bekijk het <a href="/advies/gazon-bemesten-bij-droogte">advies over bemesten bij droogte en regen</a>.</p>
+<h2>Kun je een gemiste zomerbeurt in augustus inhalen?</h2>
+<p>Augustus valt buiten de perioden die het productblad van Dungking Gazonmest noemt. Heb je in juli vanwege de droogte niet gestrooid, schuif die hoeveelheid dan niet automatisch door. Controleer eerst of de grasmat weer groeit en welk middel voor die periode geschikt is. Tel de gemiste gift ook niet op bij de najaarsbemesting.</p>
+<h2>Wat verandert er in het najaar?</h2>
+<p>Voor het gazon noemt Dungking in september tot en met november Border- en Najaarsmest. De hoeveelheid per vierkante meter verschilt van de zomergift. Ruim afgevallen blad op zodat je de korrels gelijkmatig kunt verdelen. Lees <a href="/advies/gazon-bemesten-najaar">wanneer je gazon klaar is voor de najaarsbemesting</a>.</p>
+<h2 id="hoe-vaak">Hoe vaak moet je een gazon bemesten?</h2>
+<p>Voor veel gazons zijn twee tot drie momenten per jaar een bruikbaar uitgangspunt. Controleer bij een bleke plek eerst of de grond daar verdicht of droog is. Vergelijk die plek met een groen stuk van hetzelfde gazon. Beide stukken kregen misschien evenveel mest, maar niet evenveel water.</p>
+<p>Gebruik het <a href="/advies/gazon-bemesten-schema">jaarschema voor gazonbemesting</a> om de datum en hoeveelheid per beurt te noteren.</p>
+<h2 id="stappenplan">Gazon bemesten in 6 stappen</h2>
       <ol class="steps-list">
         <li><strong>Beoordeel het gazon.</strong> Zoek eerst uit of een tekort, droogte, verdichting, ziekte of verkeerd maaien het probleem veroorzaakt.</li>
         <li><strong>Kies het doel.</strong> Voorjaarsstart, onderhoud en najaarsbemesting vragen niet vanzelfsprekend om hetzelfde product.</li>
@@ -210,9 +307,10 @@ export const advicePages = [
       </ol>
       <h2 id="dosering">Hoeveel gazonmest per m²?</h2>
       <p>Voor Dungking Gazonmest vermeldt het productblad 1 kg per 15 m² in maart-april en juni-juli. Voor de Border- en Najaarsmest staat in september-november 1 kg per 10 m². Dit zijn productspecifieke richtlijnen; gebruik ze niet automatisch voor een andere meststof.</p>
-      <aside class="note-card"><strong>Rekenvoorbeeld:</strong> voor een gazon van 90 m² is bij 1 kg per 15 m² in totaal 6 kg nodig. Bekijk de <a href="/advies/hoeveel-gazonmest-per-m2">rekentabel voor gazonmest per m²</a> voor andere oppervlakken en het verdelen over strooirondes.</aside>
+      <aside class="note-card">Voor 90 m² gazon heb je bij de richtlijn van 1 kg per 15 m² in totaal 6 kg <a href="/producten/gazonmest">Dungking Gazonmest</a> nodig. Verdeel die hoeveelheid in twee gelijke delen. Strooi de eerste helft in de lengte en de tweede helft in de breedte. Bekijk de <a href="/advies/hoeveel-gazonmest-per-m2">rekentabel voor gazonmest per m²</a>.</aside>
       <h2 id="keuze">Welke mest past bij jouw gazon?</h2>
       <p>Kies niet alleen op de term “beste gazonmest”. De beste keuze hangt af van seizoen, bodem en doel. Startersmest is gericht op het vroege voorjaar, Gazonmest op groei en onderhoud, en Border- en Najaarsmest op de latere seizoensfase. Bij een nieuw gazon of nieuwe graszoden is ook de voorbereiding van de bodem bepalend. Kies eerst de toepassing en volg daarna het bijbehorende productvoorschrift.</p>
+<p>Ga je ook de border of de haag langs? Meet die apart en bekijk <a href="/advies/tuin-bemesten">welke mest bij elk deel van je tuin past</a>.</p>
     `,
     faq: [
       ["Kun je een gazon bemesten als het droog is?", "Stel bemesting bij langdurige droogte of felle zon liever uit. Beregen na het strooien wanneer het productblad dit voorschrijft en regen uitblijft."],
@@ -228,7 +326,7 @@ export const advicePages = [
     seoTitle: "Wanneer tuin bemesten? Kalender voor gazon en planten",
     description: "Wanneer moet je de tuin bemesten? Bekijk een praktische kalender voor gazon, borders, rozen, hagen, bomen en nieuwe aanplant.",
     datePublished: "2026-08-27",
-    dateModified: "2026-08-31",
+    dateModified: "2026-12-27",
     eyebrow: "Bemestingskalender",
     intro: "Een tuin bemest je niet in één keer volgens één vast schema. Gazon, borders, rozen, hagen, bomen en nieuwe aanplant hebben elk een ander doel en moment. Gebruik de kalender als startpunt en controleer altijd bodem, groei, weer en het actuele productvoorschrift.",
     summary: "Bemest vooral wanneer planten actief groeien en de bodem voldoende vochtig is. Begin in het voorjaar met een keuze per toepassing, beoordeel in juni of juli of een vervolggift nodig is en gebruik in het najaar alleen een passende samenstelling. Bij nieuwe aanplant volg je het voorschrift voor de plantplaats in plaats van een algemene seizoensgift.",
@@ -255,6 +353,7 @@ export const advicePages = [
       <h2 id="kiezen">Welke tuinmest past bij jouw tuin?</h2>
       <p>Eco Yard Supply voert Dungking Startersmest, Gazonmest, Border- en Najaarsmest en Aanplantmest. Vergelijk de producten op <a href="/producten/">toepassing, seizoen, NPK en dosering</a>. De productnaam alleen is niet genoeg: noteer oppervlak, bodemtype, groeifase en doel voordat je kiest.</p>
       <aside class="note-card"><strong>Voorkom dubbel bemesten:</strong> houd bij wat je wanneer hebt gestrooid. Producten en seizoensgiften mogen niet automatisch worden opgeteld.</aside>
+<p>Plan je onderhoud per seizoen met het <a href="/advies/onderhoudsschema-tuin">schema voor gazon, hagen en borders</a>.</p>
     `,
     faq: [
       ["Wanneer moet je de tuin bemesten?", "Bemest wanneer planten actief groeien, de bodem voldoende vochtig is en een product aantoonbaar bij toepassing en seizoen past. Voor veel toepassingen zijn voorjaar en eventueel juni-juli belangrijke beoordelingsmomenten."],
@@ -270,7 +369,7 @@ export const advicePages = [
     seoTitle: "Insectenmest van Dungking | Uitleg en toepassingen",
     description: "Lees wat insectenmest of frass is, hoe Dungking het in meststoffen gebruikt en welk product past bij gazon, border of nieuwe aanplant.",
     datePublished: "2026-08-27",
-    dateModified: "2026-08-27",
+    dateModified: "2026-12-27",
     eyebrow: "Insectenmest",
     intro: "Insectenmest, ook wel insectenfrass genoemd, ontstaat bij de kweek van insecten en kan onder meer uit uitwerpselen, voerresten en vervellingsmateriaal bestaan. Dungking gebruikt insectenmest als organische basis of verrijking in verschillende meststoffen. De precieze samenstelling en functie verschillen per product.",
     summary: "Insectenmest is geen universeel eindproduct met één vaste dosering. Controleer altijd welk Dungking-product je gebruikt, voor welke toepassing het productblad het noemt en welke NPK, periode en hoeveelheid daarbij horen. Eco Yard Supply levert en adviseert over Dungking meststoffen vanuit Landhorst in Noord-Brabant.",
@@ -305,6 +404,7 @@ export const advicePages = [
         <li><strong>Meet de toepassing.</strong> Gebruik vierkante meters, strekkende meters of liters zoals het voorschrift aangeeft.</li>
       </ol>
       <aside class="note-card"><strong>Claimgrens:</strong> insectenmest bewijst op zichzelf geen biologische certificering, gegarandeerd resultaat of geschiktheid voor iedere plant en bodem.</aside>
+<p>Lees <a href="/advies/biologische-mest">wat je bij biologische mest moet controleren</a> voordat je een product kiest.</p>
     `,
     faq: [
       ["Is insectenmest hetzelfde als organische mest?", "Insectenmest is een organische grondstof. Een samengesteld mestproduct kan daarnaast andere voedingsstoffen bevatten; controleer daarom altijd het specifieke productblad."],
@@ -364,7 +464,7 @@ export const advicePages = [
     seoTitle: "Borders bemesten: wanneer en welke mest gebruiken?",
     description: "Wanneer moet je borders bemesten? Bekijk de kalender, dosering en het verschil tussen een bestaande border en nieuwe aanplant.",
     datePublished: "2026-08-31",
-    dateModified: "2026-08-31",
+    dateModified: "2026-12-27",
     eyebrow: "Borderadvies",
     intro: "Een border bemest je op basis van groeifase, bodem en beplanting. Maak eerst onderscheid tussen een bestaande border en een nieuw plantvak. Beoordeel daarna of een voorjaars-, zomer- of najaarsgift past en meet het werkelijk behandelde oppervlak.",
     summary: "Voor een bestaande border noemt Dungking Border- en Najaarsmest maart-april, juni-juli en september-december als toepassingsperioden. De richtlijn is 1 kg per 15 m² in voorjaar en zomer en 1 kg per 10 m² in het najaar. Voor een nieuwe border geldt een andere route met Aanplantmest: 1 kg per 10 m² volgens het productblad.",
@@ -404,6 +504,7 @@ export const advicePages = [
         <li><strong>Weeg en verdeel.</strong> Strooi gelijkmatig en voorkom hoopjes tegen stengels en wortelhalzen.</li>
         <li><strong>Volg het actuele voorschrift.</strong> Houd rekening met regen, beregening en de aanwijzingen op verpakking en productblad.</li>
       </ol>
+<p>Stem het werk in je border af op de rest van de tuin met dit <a href="/advies/onderhoudsschema-tuin">onderhoudsschema per seizoen</a>.</p>
     `,
     faq: [
       ["Wanneer moet je borders bemesten?", "Beoordeel een bestaande border in maart-april, eventueel opnieuw in juni-juli en productspecifiek in het najaar. Bemest alleen wanneer groei, bodem en weer geschikt zijn."],
@@ -468,7 +569,7 @@ export const advicePages = [
     title: "Wat is organische mest? Betekenis, werking en juiste claims",
     seoTitle: "Wat is organische mest? Organisch vs. biologisch | Eco Yard Supply",
     description: "Heldere uitleg over organische mest, organische mestkorrels en het verschil met mineraal, biologisch, natuurlijk, duurzaam en ecologisch.",
-    dateModified: "2026-08-31",
+    dateModified: "2026-12-27",
     eyebrow: "Bodemkennis",
     intro: "Organische mest levert voedingsstoffen via grondstoffen van plantaardige of dierlijke oorsprong. Dat zegt iets over herkomst en werking, maar het betekent niet automatisch dat een product biologisch gecertificeerd, volledig natuurlijk of voor elke toepassing hetzelfde is.",
     summary: "Organische mest bestaat geheel of gedeeltelijk uit organische grondstoffen. ‘Biologisch’ en ‘ecologisch’ zijn geen vrije synoniemen: gebruik zulke claims alleen met passende onderbouwing of certificering. Dungking gebruikt insectenmest als organische basis en combineert die bij verschillende producten met een toepassingsgerichte NPK-samenstelling.",
@@ -499,6 +600,7 @@ export const advicePages = [
       </ul>
       <p>Wil je specifiek voor een grasmat productsoorten afwegen? Bekijk dan <a href="/advies/organische-gazonmest-of-kunstmest">de vergelijking tussen organische gazonmest en kunstmest</a>. Daarin staan samenstelling, toepassingsmoment en praktische besliscriteria centraal.</p>
       <aside class="note-card"><strong>Transparantie:</strong> Eco Yard Supply gebruikt ‘organische meststoffen op basis van insectenmest’ als feitelijke hoofdomschrijving. Absolute milieuclaims worden alleen gebruikt wanneer de leverancier daar actuele onderbouwing voor kan geven.</aside>
+<p>Wil je <a href="/advies/biologische-mest">biologische mest kiezen</a>? Controleer deze gegevens op het etiket.</p>
     `,
     faq: [
       ["Is organische mest hetzelfde als biologische mest?", "Nee. Organisch zegt iets over de grondstoffen; biologisch kan een gecontroleerde productiewijze of certificering aanduiden."],
@@ -660,7 +762,7 @@ export const advicePages = [
     title: "Gazon bemesten in het voorjaar: timing en productkeuze",
     seoTitle: "Gazon bemesten in het voorjaar | Wanneer en hoeveel?",
     description: "Wanneer bemest je het gazon in het voorjaar? Vergelijk Startersmest en Gazonmest, bereken de dosering en voorkom bemesten bij vorst of droogte.",
-    dateModified: "2026-08-31",
+    dateModified: "2026-12-27",
     eyebrow: "Voorjaarsbemesting",
     intro: "Bemest een gazon in het voorjaar pas wanneer de groei zichtbaar op gang komt en de bodem niet bevroren, kletsnat of uitgedroogd is. Kies Startersmest voor een vroege seizoensstart of Gazonmest voor gericht gazononderhoud in maart en april.",
     summary: "Kijk naar groei en bodem in plaats van alleen naar de kalender. Dungking Startersmest kan volgens het productblad van februari tot mei worden gebruikt; Dungking Gazonmest is voor de eerste onderhoudsbeurt in maart-april bedoeld. Beide vermelden 1 kg per 15 m², maar hebben een andere samenstelling en functie.",
@@ -703,6 +805,7 @@ export const advicePages = [
       <h2 id="rekenvoorbeeld">Rekenvoorbeeld voor 120 m²</h2>
       <p>Bij een dosering van 1 kg per 15 m² is voor 120 m² in totaal 8 kg nodig. Weeg de hoeveelheid af en gebruik niet een hele extra zak omdat dit gemakkelijker uitkomt.</p>
       <aside class="note-card"><strong>Niet direct opnieuw bemesten.</strong> Zowel het product, het weer als het maaibeheer beïnvloeden wat je ziet. Wacht de opgegeven werkingsperiode af en beoordeel daarna opnieuw.</aside>
+<p>Noteer je eerste gift in het <a href="/advies/gazon-bemesten-schema">bemestingsschema voor je gazon</a>.</p>
     `,
     faq: [
       ["In welke maand bemest je het gazon in het voorjaar?", "De groeiomstandigheden zijn belangrijker dan één vaste maand. Startersmest vermeldt februari-mei; Gazonmest vermeldt maart-april. Wacht bij vorst, verzadiging of droogtestress."],
@@ -717,7 +820,7 @@ export const advicePages = [
     title: "Gazon bemesten in het najaar: sterker de winter in",
     seoTitle: "Gazon bemesten in het najaar | Najaarsmest en dosering",
     description: "Praktische gids voor gazonbemesting in september, oktober en november. Met verschil tussen voorjaars- en najaarsmest en dosering per m².",
-    dateModified: "2026-08-27",
+    dateModified: "2026-12-27",
     eyebrow: "Najaarsbemesting",
     intro: "Najaarsbemesting heeft een ander doel dan een voorjaarsbeurt. In plaats van vooral snelle groei draait het om een samenstelling die past bij afharding en winterweerbaarheid, toegepast terwijl het gazon en de bodem nog actief zijn.",
     summary: "Gebruik voor het gazon in september-november een passende najaarsmest. De Dungking Border- en Najaarsmest vermeldt voor deze fase 1 kg per 10 m². Ruim blad op, strooi gelijkmatig en bemest niet op bevroren, verzadigde of uitgedroogde grond.",
@@ -746,6 +849,7 @@ export const advicePages = [
         <li><strong>Blijf normaal onderhouden.</strong> Maai zolang het gras groeit, maar scalpeer het gazon niet.</li>
       </ol>
       <aside class="note-card"><strong>Mos in het najaar?</strong> Najaarsmest is geen mosbestrijder. Onderzoek ook licht, vocht, verdichting en maaihoogte.</aside>
+<p>Vergelijk je eerdere giften in de <a href="/advies/gazon-bemesten-schema">jaarkalender voor gazonmest</a>.</p>
     `,
     faq: [
       ["Welke mest gebruik je voor het gazon in het najaar?", "Kies een najaarssamenstelling die past bij afharding. Binnen het assortiment is dat Dungking Border- en Najaarsmest."],
@@ -814,6 +918,7 @@ export const advicePages = [
     eyebrow: "Haagadvies",
     intro: "Maak bij een beukenhaag onderscheid tussen aanplanten en onderhouden. Bij een nieuwe haag draait het om bodemvoorbereiding en wortelcontact; een bestaande haag bemest je alleen gericht op basis van seizoen, groei en bodemconditie.",
     summary: "Voor nieuwe hagen vermeldt Dungking Aanplantmest 5 kg per 10 strekkende meter of 0,3 kg per 50 liter. Voor een bestaande beukenhaag is geen aparte productspecifieke dosering beschikbaar: beoordeel eerst bodem, groei en seizoen en gebruik alleen een product dat aantoonbaar voor heesters of hagen past.",
+    dateModified: "2026-12-27",
     body: `
       <h2 id="nieuw-of-bestaand">Nieuwe of bestaande beukenhaag?</h2>
       <div class="table-wrap"><table class="advice-table">
@@ -834,6 +939,7 @@ export const advicePages = [
       <p>Kijk eerst naar scheutgroei, bladkleur, vocht, concurrentie van gras en verdichting langs de haag. Geel of bruin blad betekent niet automatisch een voedingstekort. Bij structurele problemen kan een bodemcontrole zinvoller zijn dan direct mest strooien.</p>
       <p>Border- en Najaarsmest wordt door Dungking onder meer genoemd voor heesters en bomen. Omdat het productblad geen aparte beukenhaagdosering geeft, adviseert Eco Yard Supply de hoeveelheid en het moment liever op basis van de werkelijke situatie.</p>
       <aside class="note-card"><strong>Regionaal project?</strong> Stuur lengte, plantmaat, aanplantdatum, bodemtype en foto's mee voor gerichter advies in Noord-Brabant.</aside>
+<p>Combineer je haag met gras en borders? Bekijk het <a href="/advies/onderhoudsschema-tuin">onderhoudsschema voor de hele tuin</a>.</p>
     `,
     faq: [
       ["Hoeveel aanplantmest gebruik je voor een beukenhaag?", "Dungking Aanplantmest vermeldt voor hagen 5 kg per 10 strekkende meter, of 0,3 kg per 50 liter. Gebruik één passende rekeneenheid."],
