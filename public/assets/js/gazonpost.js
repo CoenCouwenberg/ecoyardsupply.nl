@@ -20,7 +20,7 @@ gazonpost.addEventListener("submit", async (event) => {
     const result = await response.json();
     if (response.ok && result.success) {
       gazonpost.reset();
-      status.textContent = "Welkom bij Gazonpost! Je bent aangemeld.";
+      status.textContent = "Welkom bij Tuinpost! Je bent aangemeld.";
     } else {
       status.textContent = result.errors?.EMAIL || "Aanmelden is niet gelukt. Controleer je e-mailadres en probeer het opnieuw.";
     }

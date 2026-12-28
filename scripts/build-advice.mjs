@@ -298,7 +298,7 @@ const homeHtml = await fs.readFile(homeFile, "utf8");
 await fs.writeFile(homeFile, homeHtml.replace(/<!-- novaferm-section:start -->[\s\S]*?<!-- novaferm-section:end -->/, `<!-- novaferm-section:start -->${makePortable(novafermSection(), "", "./")}<!-- novaferm-section:end -->`));
 
 const urls = [
-  ["/", "2026-11-10"], ["/producten/", priceUpdate], ["/producten/novaferm-viva", [priceUpdate, "2026-12-27"].sort().at(-1)], ["/producten/kingseed", priceUpdate], ["/producten/vitalmix", priceUpdate], ["/producten/startersmest", priceUpdate], ["/producten/gazonmest", priceUpdate], ["/producten/bordermest", priceUpdate], ["/producten/aanplantmest", priceUpdate],
+  ["/", "2026-12-28"], ["/producten/", priceUpdate], ["/producten/novaferm-viva", [priceUpdate, "2026-12-27"].sort().at(-1)], ["/producten/kingseed", priceUpdate], ["/producten/vitalmix", priceUpdate], ["/producten/startersmest", "2026-12-28"], ["/producten/gazonmest", priceUpdate], ["/producten/bordermest", priceUpdate], ["/producten/aanplantmest", priceUpdate],
   ["/voor-hoveniers", seedUpdate], ["/advies/", advicePages.map(articleModified).sort().at(-1)], ...advicePages.map((page) => [`/advies/${page.slug}`, articleModified(page)]),
 ];
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([url, lastmod]) => `  <url><loc>${site}${url}</loc><lastmod>${lastmod}</lastmod></url>`).join("\n")}\n</urlset>\n`;

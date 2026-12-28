@@ -70,31 +70,32 @@ export const advicePages = [
     product: {"href": "/producten/bordermest", "label": "Bekijk Dungking Border- en Najaarsmest", "note": "Dungking Border- en Najaarsmest heeft voor borders en gazons verschillende toepassingsperioden."},
   },
   {
-    slug: "biologische-mest",
-    title: "Biologische mest kiezen: wat vertelt het etiket?",
-    seoTitle: "Biologische mest kiezen | Wat staat er op het etiket?",
-    description: "Zoek je biologische mest? Lees welke informatie je op de verpakking controleert en wat insectenmest, NPK en de productnaam je vertellen.",
+    slug: "meststof-etiket",
+    title: "Hoe lees je het etiket van een meststof?",
+    seoTitle: "Etiket van meststoffen lezen | Eco Yard Supply",
+    description: "Lees wat het etiket vertelt over grondstoffen, NPK en dosering. Vergelijk Dungking Aanplantmest en Gazonmest aan de hand van hun productbladen.",
     datePublished: "2026-12-27",
     eyebrow: "Meststoffen vergelijken",
-    intro: "Zoek je biologische mest, controleer dan welke biologische toepassing de fabrikant voor het exacte product kan onderbouwen. Alleen de vermelding ‘organisch’ of ‘met insectenmest’ op de zak geeft daarover geen uitsluitsel.",
-    summary: "Vraag naar het actuele productblad van de exacte variant. Een grondstofpercentage vertelt iets anders dan een NPK-waarde. Geen van beide bewijst een biologische certificering.",
+    dateModified: "2026-12-28",
+    intro: "Begin bij de productnaam en de toepassing op de verpakking. Kijk daarna naar de samenstelling en controleer hoeveel je voor jouw gazon, border of haag nodig hebt.",
+    summary: "Een percentage insectenmest vertelt je hoeveel van die grondstof in het product zit. De NPK-waarde geeft informatie over de voedingsstoffen. De dosering lees je apart af.",
     photo: {"product": "aanplantmest", "label": "Emmer", "caption": "Controleer de volledige naam van de meststof voordat je het productblad erbij pakt."},
     body: `
-<h2>Wat bedoel je met biologische mest?</h2>
-<p>Wil je weten waar de grondstoffen vandaan komen? Kijk dan bij de samenstelling. Wil je dat een meststof aan een specifieke biologische eis voldoet? Schrijf die eis op en vraag de leverancier waar je de bevestiging voor precies deze meststof kunt vinden.</p>
-<p>Dat onderscheid helpt ook als je voor iemand anders inkoopt. Een klant die vraagt om mest met organische grondstoffen kan een andere keuze maken dan een opdrachtgever die bewijs voor een bepaalde toepassing verlangt. Lees meer over de <a href="/advies/organische-mest">betekenis van organische mest</a>.</p>
+<h2>Waar begin je als je twee zakken mest vergelijkt?</h2>
+<p>Leg de zakken naast elkaar en zoek op beide etiketten de toepassing die je nodig hebt. Bij een nieuwe haag kan de dosering per strekkende meter staan, terwijl je voor gazonmest met vierkante meters rekent. Controleer daarom de eenheid voordat je hoeveelheden vergelijkt.</p>
+<p>Wil je weten waar de grondstoffen vandaan komen? Lees dan ook <a href="/advies/organische-mest">wat organische mest is</a>.</p>
 <h2>Waar kijk je op de verpakking?</h2><div class="table-wrap"><table class="advice-table compact-table"><thead><tr><th scope="col">Gegeven</th><th scope="col">Wat kun je ermee?</th></tr></thead>
 <tbody><tr><td>Productnaam en variant</td><td>Vergelijk de naam op de zak met die op het productblad. Binnen één merk kunnen de samenstellingen verschillen.</td></tr>
 <tr><td>Grondstoffen</td><td>Kijk welke bestanddelen de fabrikant noemt en of een percentage op één bestanddeel slaat.</td></tr>
-<tr><td>NPK</td><td>Vergelijk stikstof, fosfor en kalium. De cijfers zeggen op zichzelf niets over biologische certificering.</td></tr>
-<tr><td>Onderbouwing</td><td>Controleer voor welk product en welke toepassing de verklaring geldt. Vraag bij twijfel om de actuele versie.</td></tr></tbody></table></div>
-<h2>Is mest met insectenmest automatisch biologisch?</h2>
-<p>Nee. Neem <a href="/producten/aanplantmest">Dungking Aanplantmest</a>. Het productblad vermeldt ten minste 80% insectenmest. Daarmee weet je iets over de samenstelling van deze bodemverbeteraar. Je kunt uit dat percentage niet afleiden dat de aanplantmest biologisch gecertificeerd is.</p>
+<tr><td>NPK</td><td>Vergelijk de vermelde gehalten aan stikstof, fosfor en kalium.</td></tr>
+<tr><td>Dosering</td><td>Controleer voor welk oppervlak, welke periode en welke toepassing de hoeveelheid geldt.</td></tr></tbody></table></div>
+<h2>Wat is het verschil tussen een grondstofpercentage en een NPK-waarde?</h2>
+<p>Het productblad van <a href="/producten/aanplantmest">Dungking Aanplantmest</a> vermeldt ten minste 80% insectenmest. Dat percentage beschrijft het aandeel van één grondstof in deze bodemverbeteraar.</p>
 <p>Kijk je vervolgens naar <a href="/producten/gazonmest">Dungking Gazonmest</a>, dan kom je de aanduiding NPK 9-3-6 + 4MgO tegen. Dat is informatie over de voedingsstoffen in de gazonmest. Het percentage insectenmest van de aanplantmest kun je niet overnemen voor dit product.</p>
-<h2>Welke vraag stel je vóór aankoop?</h2><aside class="note-card">‘Ik wil deze meststof gebruiken voor mijn gazon. Op de verpakking staat dat er insectenmest in zit. Kun je me op het actuele productblad aanwijzen welke biologische toepassing voor deze exacte variant is bevestigd?’</aside>
+<h2>Welke vraag stel je vóór aankoop?</h2><aside class="note-card">‘Ik wil mijn gazon bemesten. Waar vind ik op het productblad hoeveel ik per vierkante meter nodig heb en wanneer ik de korrels kan strooien?’</aside>
 <p>Stuur een foto van de voorkant én van de samenstelling op de achterkant mee. Als je weet dat het product past bij je doel, bereken je de gift aan de hand van de verpakking. Voor gras kun je de <a href="/advies/hoeveel-gazonmest-per-m2">hoeveelheid gazonmest per m²</a> narekenen.</p>
     `,
-    faq: [["Geldt de informatie op een zak ook voor een emmer van hetzelfde merk?", "Vergelijk de volledige productnaam, samenstelling en gebruiksaanwijzing. Alleen de merknaam is onvoldoende om vast te stellen dat het om dezelfde meststof gaat."], ["Kan ik aan de kleur van de korrels zien of mest biologisch is?", "Nee. Een detailfoto laat de vorm en kleur zien. Voor de herkomst en onderbouwing heb je de productinformatie nodig."], ["Welke gegevens bewaar ik als de zak leeg is?", "Bewaar het originele etiket met de productnaam, partijgegevens en dosering. Houd het bijbehorende productblad erbij, zodat je de informatie later kunt terugvinden."]],
+    faq: [["Geldt de informatie op een zak ook voor een emmer van hetzelfde merk?", "Vergelijk de volledige productnaam, samenstelling en gebruiksaanwijzing. Alleen de merknaam is onvoldoende om vast te stellen dat het om dezelfde meststof gaat."], ["Kan ik aan de kleur van de korrels zien welke grondstoffen erin zitten?", "Nee. Een detailfoto laat de vorm en kleur zien. Voor de samenstelling heb je de productinformatie nodig."], ["Welke gegevens bewaar ik als de zak leeg is?", "Bewaar het originele etiket met de productnaam, partijgegevens en dosering. Houd het bijbehorende productblad erbij, zodat je de informatie later kunt terugvinden."]],
     related: ["organische-mest", "insectenmest", "organische-gazonmest-of-kunstmest"],
     sourceNote: "<p>Vergelijk de productbladen van <a href=\"/public/assets/pdfs/dungking-aanplantmest.pdf\">Aanplantmest</a> en <a href=\"/public/assets/pdfs/dungking-gazonmest.pdf\">Gazonmest</a> voor de samenstelling van beide producten.</p>",
     product: {"href": "/producten/aanplantmest", "label": "Bekijk Dungking Aanplantmest", "note": "Controleer de volledige naam van de meststof voordat je het productblad erbij pakt."},
@@ -369,14 +370,14 @@ export const advicePages = [
     seoTitle: "Insectenmest van Dungking | Uitleg en toepassingen",
     description: "Lees wat insectenmest of frass is, hoe Dungking het in meststoffen gebruikt en welk product past bij gazon, border of nieuwe aanplant.",
     datePublished: "2026-08-27",
-    dateModified: "2026-12-27",
     eyebrow: "Insectenmest",
     intro: "Insectenmest, ook wel insectenfrass genoemd, ontstaat bij de kweek van insecten en kan onder meer uit uitwerpselen, voerresten en vervellingsmateriaal bestaan. Dungking gebruikt insectenmest als organische basis of verrijking in verschillende meststoffen. De precieze samenstelling en functie verschillen per product.",
     summary: "Insectenmest is geen universeel eindproduct met één vaste dosering. Controleer altijd welk Dungking-product je gebruikt, voor welke toepassing het productblad het noemt en welke NPK, periode en hoeveelheid daarbij horen. Eco Yard Supply levert en adviseert over Dungking meststoffen vanuit Landhorst in Noord-Brabant.",
+    dateModified: "2026-12-28",
     body: `
       <h2 id="wat-is-insectenmest">Wat is insectenmest of frass?</h2>
       <p>Insectenmest is materiaal uit de insectenkweek. De term zegt iets over de herkomst, maar niet automatisch over een vaste voedingswaarde, certificering of werking. Grondstof, verwerking en eventuele toegevoegde voedingsstoffen bepalen wat een concreet mestproduct doet.</p>
-      <p>Daarom gebruikt Eco Yard Supply de feitelijke omschrijving <strong>organische meststoffen op basis van insectenmest</strong>. De woorden biologisch, ecologisch, volledig natuurlijk of duurzaam zijn geen vrije synoniemen en worden alleen gebruikt wanneer daar passende onderbouwing voor is.</p>
+      <p>Daarom gebruikt Eco Yard Supply de feitelijke omschrijving <strong>organische meststoffen op basis van insectenmest</strong>. De woorden ecologisch, volledig natuurlijk of duurzaam zijn geen vrije synoniemen en worden alleen gebruikt wanneer daar passende onderbouwing voor is.</p>
       <h2 id="dungking">Hoe gebruikt Dungking insectenmest?</h2>
       <div class="table-wrap"><table class="advice-table">
         <thead><tr><th>Product</th><th>Rol</th><th>Belangrijk bij de keuze</th></tr></thead>
@@ -403,12 +404,12 @@ export const advicePages = [
         <li><strong>Lees productblad en verpakking.</strong> NPK, dosering en toepassingsperiode zijn productspecifiek.</li>
         <li><strong>Meet de toepassing.</strong> Gebruik vierkante meters, strekkende meters of liters zoals het voorschrift aangeeft.</li>
       </ol>
-      <aside class="note-card"><strong>Claimgrens:</strong> insectenmest bewijst op zichzelf geen biologische certificering, gegarandeerd resultaat of geschiktheid voor iedere plant en bodem.</aside>
-<p>Lees <a href="/advies/biologische-mest">wat je bij biologische mest moet controleren</a> voordat je een product kiest.</p>
+      <aside class="note-card">Controleer per product voor welke planten en bodem de meststof bedoeld is.</aside>
+<p>Lees <a href="/advies/meststof-etiket">hoe je de samenstelling en dosering op het etiket controleert</a>.</p>
     `,
     faq: [
       ["Is insectenmest hetzelfde als organische mest?", "Insectenmest is een organische grondstof. Een samengesteld mestproduct kan daarnaast andere voedingsstoffen bevatten; controleer daarom altijd het specifieke productblad."],
-      ["Is insectenmest hetzelfde als biologische mest?", "Nee. Biologisch kan naar een gecontroleerde productiewijze of certificering verwijzen. Gebruik die claim alleen als het concrete product daarvoor aantoonbaar is gecertificeerd."],
+      ["Hoeveel insectenmest zit er in een meststof?", "Dat verschilt per product. Dungking Aanplantmest bevat volgens het productblad ten minste 80% insectenmest. Dat percentage geldt niet vanzelf voor andere producten."],
       ["Waar kan ik Dungking insectenmest in Noord-Brabant krijgen?", "Eco Yard Supply levert en adviseert over Dungking meststoffen vanuit Landhorst. Neem vooraf contact op voor productkeuze, beschikbaarheid, levering of afhalen op afspraak."],
     ],
     related: ["organische-mest", "tuin-bemesten", "mest-bij-aanplanten"],
@@ -567,22 +568,22 @@ export const advicePages = [
   {
     slug: "organische-mest",
     title: "Wat is organische mest? Betekenis, werking en juiste claims",
-    seoTitle: "Wat is organische mest? Organisch vs. biologisch | Eco Yard Supply",
-    description: "Heldere uitleg over organische mest, organische mestkorrels en het verschil met mineraal, biologisch, natuurlijk, duurzaam en ecologisch.",
-    dateModified: "2026-12-27",
+    seoTitle: "Wat is organische mest en hoe werkt het? | Eco Yard Supply",
+    description: "Heldere uitleg over organische mest, organische mestkorrels en het verschil met mineraal, natuurlijk, duurzaam en ecologisch.",
     eyebrow: "Bodemkennis",
-    intro: "Organische mest levert voedingsstoffen via grondstoffen van plantaardige of dierlijke oorsprong. Dat zegt iets over herkomst en werking, maar het betekent niet automatisch dat een product biologisch gecertificeerd, volledig natuurlijk of voor elke toepassing hetzelfde is.",
-    summary: "Organische mest bestaat geheel of gedeeltelijk uit organische grondstoffen. ‘Biologisch’ en ‘ecologisch’ zijn geen vrije synoniemen: gebruik zulke claims alleen met passende onderbouwing of certificering. Dungking gebruikt insectenmest als organische basis en combineert die bij verschillende producten met een toepassingsgerichte NPK-samenstelling.",
+    intro: "Organische mest levert voedingsstoffen via grondstoffen van plantaardige of dierlijke oorsprong. De precieze samenstelling en toepassing verschillen per product.",
+    summary: "Organische mest bestaat geheel of gedeeltelijk uit organische grondstoffen. Dungking gebruikt insectenmest als organische basis en combineert die bij verschillende producten met een toepassingsgerichte NPK-samenstelling.",
+    dateModified: "2026-12-28",
     body: `
       <h2 id="betekenis">Wat betekent organische mest?</h2>
       <p>Bij organische bemesting komen voedingsstoffen uit organisch materiaal. Bodemorganismen spelen een rol bij het beschikbaar maken van een deel van die voeding. De precieze snelheid hangt onder meer af van product, bodemtemperatuur, vocht en bodemleven.</p>
       <p>Een samengesteld product kan een organische basis combineren met toegevoegde minerale voedingsstoffen. Daarom beschrijven we ieder Dungking-product op basis van zijn eigen productblad en noemen we niet het hele assortiment één bodemverbeteraar.</p>
-      <h2 id="begrippen">Organisch, biologisch, natuurlijk, duurzaam en ecologisch</h2>
+      <h2 id="begrippen">Organisch, natuurlijk, duurzaam en ecologisch</h2>
       <div class="table-wrap"><table class="advice-table">
         <thead><tr><th>Term</th><th>Wat de term aangeeft</th><th>Voorzichtigheid</th></tr></thead>
         <tbody>
           <tr><td>Organisch</td><td>Herkomst of basis uit organisch materiaal</td><td>Kijk nog steeds naar de volledige samenstelling</td></tr>
-          <tr><td>Biologisch</td><td>Kan verwijzen naar gecontroleerde biologische productie</td><td>Niet claimen zonder aantoonbare certificering</td></tr>
+
           <tr><td>Natuurlijk</td><td>Algemene herkomstclaim</td><td>Zegt niet dat niets is toegevoegd of bewerkt</td></tr>
           <tr><td>Duurzaam</td><td>Brede afweging van grondstoffen en impact</td><td>Maak concreet waarop de claim is gebaseerd</td></tr>
           <tr><td>Ecologisch</td><td>Suggereert rekening houden met ecosystemen</td><td>Gebruik niet als leeg synoniem voor duurzaam</td></tr>
@@ -600,10 +601,10 @@ export const advicePages = [
       </ul>
       <p>Wil je specifiek voor een grasmat productsoorten afwegen? Bekijk dan <a href="/advies/organische-gazonmest-of-kunstmest">de vergelijking tussen organische gazonmest en kunstmest</a>. Daarin staan samenstelling, toepassingsmoment en praktische besliscriteria centraal.</p>
       <aside class="note-card"><strong>Transparantie:</strong> Eco Yard Supply gebruikt ‘organische meststoffen op basis van insectenmest’ als feitelijke hoofdomschrijving. Absolute milieuclaims worden alleen gebruikt wanneer de leverancier daar actuele onderbouwing voor kan geven.</aside>
-<p>Wil je <a href="/advies/biologische-mest">biologische mest kiezen</a>? Controleer deze gegevens op het etiket.</p>
+<p>Vergelijk je twee producten? Bekijk <a href="/advies/meststof-etiket">hoe je het etiket van een meststof leest</a>.</p>
     `,
     faq: [
-      ["Is organische mest hetzelfde als biologische mest?", "Nee. Organisch zegt iets over de grondstoffen; biologisch kan een gecontroleerde productiewijze of certificering aanduiden."],
+      ["Hoe herken ik organische grondstoffen?", "Bekijk de samenstelling op het etiket of in het productblad. Zoek naar de genoemde grondstoffen, zoals insectenmest. De NPK-waarde alleen vertelt je niets over hun herkomst."],
       ["Werkt organische mest direct?", "De werking verschilt per samenstelling en omstandigheden. Temperatuur, vocht en bodemleven beïnvloeden hoe voedingsstoffen beschikbaar komen."],
       ["Is alle Dungking-mest een bodemverbeteraar?", "Nee. De Aanplantmest wordt zo beschreven; de andere producten zijn toepassingsgerichte mestkorrels met een eigen NPK-samenstelling."],
     ],
@@ -616,14 +617,14 @@ export const advicePages = [
     seoTitle: "Organische gazonmest of kunstmest voor je gazon?",
     description: "Vergelijk organische gazonmest en kunstmest op samenstelling, werking, bodem, seizoen en dosering. Kies op productspecificatie, niet op een algemene claim.",
     datePublished: "2026-08-31",
-    dateModified: "2026-08-31",
     eyebrow: "Gazonmest vergelijken",
     intro: "Organische gazonmest en kunstmest verschillen in grondstoffen en de manier waarop voedingsstoffen zijn samengesteld en beschikbaar komen. De productnaam alleen bepaalt niet wat het beste past: kijk naar NPK, toepassingsperiode, bodem, weer en het doel van de bemesting.",
     summary: "Kies gazonmest niet uitsluitend op het etiket ‘organisch’ of ‘kunstmest’. Vergelijk de volledige samenstelling, dosering, toepassingsperiode en conditie van het gazon. Dungking Gazonmest gebruikt insectenmest als organische basis of verrijking en bevat daarnaast een productspecifieke voedingssamenstelling. Volg daarom altijd het concrete productblad.",
+    dateModified: "2026-12-28",
     body: `
       <h2 id="verschil">Wat is het verschil tussen organische gazonmest en kunstmest?</h2>
       <p>Bij organische mest zijn organische grondstoffen onderdeel van de voedingsbron. Bodemorganismen, temperatuur en vocht beïnvloeden hoe een deel van die voeding beschikbaar komt. Met kunstmest wordt doorgaans een minerale meststof bedoeld waarvan voedingsstoffen in direct beschikbare minerale vormen zijn samengesteld.</p>
-      <p>In de praktijk bestaan ook samengestelde producten die een organische basis combineren met toegevoegde minerale voedingsstoffen. De tegenstelling is dus niet altijd zwart-wit. Lees de volledige productspecificatie en gebruik termen als biologisch, natuurlijk of ecologisch niet automatisch als synoniem voor organisch.</p>
+      <p>In de praktijk bestaan ook samengestelde producten die een organische basis combineren met toegevoegde minerale voedingsstoffen. De tegenstelling is dus niet altijd zwart-wit. Lees de volledige productspecificatie en gebruik termen als natuurlijk of ecologisch niet automatisch als synoniem voor organisch.</p>
       <div class="table-wrap"><table class="advice-table">
         <thead><tr><th>Vergelijkingspunt</th><th>Organische basis</th><th>Minerale meststof / kunstmest</th></tr></thead>
         <tbody>
@@ -644,7 +645,7 @@ export const advicePages = [
         <li><strong>Houd eerdere giften bij.</strong> Combineer producten niet zonder te weten wat al is gegeven.</li>
       </ol>
       <h2 id="dungking">Hoe past Dungking Gazonmest in deze vergelijking?</h2>
-      <p><a href="/producten/gazonmest">Dungking Gazonmest</a> is een mestkorrel op basis van insectenmest met NPK 9-3-6 + 4MgO. Het productblad noemt maart-april en juni-juli als toepassingsperioden en 1 kg per 15 m² als richtlijn. De organische grondstof zegt niet dat het product biologisch gecertificeerd is en vervangt de rest van de productspecificatie niet.</p>
+      <p><a href="/producten/gazonmest">Dungking Gazonmest</a> is een mestkorrel op basis van insectenmest met NPK 9-3-6 + 4MgO. Het productblad noemt maart-april en juni-juli als toepassingsperioden en 1 kg per 15 m² als richtlijn.</p>
       <p>Voor een vroege voorjaarsstart en voor de najaarsfase zijn binnen het assortiment andere samenstellingen beschikbaar. Bekijk daarom ook de <a href="/advies/gazon-bemesten">jaarkalender voor gazonbemesting</a> voordat je kiest.</p>
       <h2 id="misverstanden">Drie misverstanden bij het vergelijken</h2>
       <ul class="check-list content-checks">
@@ -655,7 +656,7 @@ export const advicePages = [
       <aside class="note-card"><strong>Objectieve keuze:</strong> Eco Yard Supply verkoopt Dungking meststoffen. Deze vergelijking is bedoeld om de keuzecriteria helder te maken, niet om ieder ander product zonder productspecificatie te beoordelen.</aside>
     `,
     faq: [
-      ["Is organische gazonmest hetzelfde als biologische gazonmest?", "Nee. Organisch beschrijft de herkomst van grondstoffen; biologisch kan naar een gecontroleerde productiewijze of certificering verwijzen."],
+      ["Kan een organische gazonmest ook mineralen bevatten?", "Ja. Controleer de volledige samenstelling op het productblad om te zien welke voedingsstoffen zijn toegevoegd."],
       ["Werkt kunstmest sneller dan organische gazonmest?", "Minerale voedingsstoffen kunnen sneller beschikbaar zijn, maar het resultaat hangt ook af van formulering, dosering, bodem, vocht, temperatuur en de oorzaak van het gazonprobleem."],
       ["Welke mest kiest Eco Yard Supply voor gazononderhoud?", "Eco Yard Supply voert Dungking Gazonmest voor maart-april en juni-juli. Controleer eerst of seizoen, doel en gazonconditie bij dit product passen."],
     ],

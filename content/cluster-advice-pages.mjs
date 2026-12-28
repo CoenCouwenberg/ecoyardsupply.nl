@@ -277,7 +277,7 @@ export const clusterAdvicePages = [
 <p>Een product met een andere samenstelling kan ook een andere richtlijn of functie hebben. Verdubbel of halveer daarom niet zelfstandig de gift om twee etiketten gelijk te trekken. Met de <a href="/advies/hoeveel-gazonmest-per-m2">berekening voor gazonmest</a> gebruik je de hoeveelheid die bij de gekozen toepassing hoort.</p>
 <h2 id="grond">Hoe lees je bemesting in een grondmengsel?</h2>
 <p>Bij Vitalmix wordt bemesting 4-7-7 genoemd als ingrediënt, naast andere grondstoffen en aanplantmest. Dat is geen opgegeven NPK-waarde van de volledige zak grond. De hoeveelheid grond in liters kun je evenmin behandelen als een mestgift in kilogrammen.</p>
-<p>Ook de herkomst van een meststof is een afzonderlijke vraag. Lees <a href="/advies/insectenmest">hoe Dungking insectenmest gebruikt</a> als je wilt begrijpen wat die basis betekent. NPK alleen zegt niets over een biologisch keurmerk of een absolute milieuclaim.</p>`,
+<p>Ook de herkomst van een meststof is een afzonderlijke vraag. Lees <a href="/advies/insectenmest">hoe Dungking insectenmest gebruikt</a> als je wilt begrijpen wat die basis betekent. NPK alleen zegt niets over de herkomst van de grondstoffen.</p>`,
     faq: [
       ["Is een hoger NPK-getal altijd beter?", "Nee. Kies een samenstelling en gebruiksvoorschrift die bij de toepassing passen. Het etiket is geen ranglijst van kwaliteit."],
       ["Is Vitalmix zelf een NPK 4-7-7-meststof?", "Die conclusie kun je niet trekken. De aangeleverde Vitalmix-informatie noemt bemesting 4-7-7 als toevoeging in het grondmengsel, niet als NPK-declaratie van het hele product."],

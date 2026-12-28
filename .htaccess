@@ -3,6 +3,9 @@ DirectoryIndex index.html
 
 RewriteEngine On
 
+# Eerder gepubliceerde adviespagina, inclusief oude HTML-variant.
+RewriteRule ^advies/biologische-mest(?:\.html)?/?$ /advies/meststof-etiket [R=301,L,NC]
+
 # Houd interne projectdocumentatie en SEO-onderzoek buiten de publieke website.
 RewriteRule \.(?:md|xlsm)$ - [F,L,NC]
 
